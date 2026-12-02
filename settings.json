@@ -49,6 +49,7 @@
   },
   "outputStyle": "Concise",
   "feedbackDrafts": "off",
+  "feedbackSurveyRate": 0,
   "modelSettings": {
     "claude-opus-5": {
       "effortLevel": "xhigh"
