@@ -13,6 +13,7 @@
 !skills/
 !skills/**
 skills/synced/
+skills/.trash/
 
 __pycache__/
 *.pyc
