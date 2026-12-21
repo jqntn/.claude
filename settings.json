@@ -28,14 +28,37 @@
   },
   "enabledPlugins": {
     "caveman@caveman": false,
+    "dotnet-test@dotnet-agent-skills": true,
+    "dotnet-advanced@dotnet-agent-skills": true,
+    "dotnet-data@dotnet-agent-skills": true,
+    "dotnet-diag@dotnet-agent-skills": true,
+    "dotnet-nuget@dotnet-agent-skills": true,
+    "dotnet-upgrade@dotnet-agent-skills": true,
+    "dotnet-test-migration@dotnet-agent-skills": true,
+    "dotnet-aspnetcore@dotnet-agent-skills": true,
+    "unity@claude-plugins-official": true,
     "ponytail@ponytail": true,
     "asd-ste100@skills-dir": false
   },
   "extraKnownMarketplaces": {
+    "obvious-marketplace": {
+      "source": {
+        "source": "git",
+        "url": "https://gitlab.obvious.tech/obvious/tools/claude-marketplace.git"
+      },
+      "autoUpdate": true
+    },
     "caveman": {
       "source": {
         "source": "github",
         "repo": "JuliusBrussee/caveman"
+      },
+      "autoUpdate": true
+    },
+    "dotnet-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "dotnet/skills"
       },
       "autoUpdate": true
     },
