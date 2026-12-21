@@ -1,4 +1,4 @@
-*
+/*
 
 !.gitignore
 !.gitattributes
@@ -8,10 +8,8 @@
 !ccstatusline-config.json
 
 !hooks/
-!hooks/**
 
 !skills/
-!skills/**
 skills/synced/
 skills/.trash/
 
